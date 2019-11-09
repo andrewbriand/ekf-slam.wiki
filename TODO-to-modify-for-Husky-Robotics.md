@@ -10,3 +10,6 @@ They are modified at ekfslam.cpp:130 (as part of mu)
 We could possibly make a subclass of Eigen::VectorXd that reads from and writes to the map.
 
 Anywhere else they're modified?
+
+Problem: do we resize mu and the other matrices when we encounter more obstacles? How do we go about doing this?
+
